@@ -1,0 +1,10 @@
+fastapi 
+uvicorn 
+gitpython 
+chromadb 
+sentence-transformers 
+python-dotenv
+langchain
+langchain-groq
+groq
+langchain-community

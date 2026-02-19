@@ -1,0 +1,83 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+venv.bak/
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+.coverage.*
+
+# Mypy
+.mypy_cache/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Installer logs
+pip-log.txt
+
+# Python virtualenv
+*.venv
+
+# Byte-compiled / optimized / DLL files
+*.pyo
+*.pyd
+
+# Test / debug
+.pytest_cache/
+
+# Pyre type check
+.pyre/
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+
+# IDE metadata
+.ropeproject/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# OneDrive temporary files
+~$*
+
+# Local python version manager
+.python-version
+
+# Notebook
+*.ipynb
+
